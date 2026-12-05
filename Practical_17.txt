@@ -1,0 +1,40 @@
+EXPERIMENT NO. 17
+
+AIM:
+
+To write a C program to print a 6 × 6 multiplication table pattern using nested loops.
+
+CONCEPTS USED:
+
+- Nested for loop
+- for loop
+- Multiplication operator (*)
+- printf() function
+- Newline character (\n)
+- Return statement
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program uses two nested for loops to print a 6 × 6 multiplication table. The outer loop controls the rows, while the inner loop controls the columns. The multiplication operator (*) calculates the product of the current row and column values. The %4d format specifier provides proper spacing to align the output.
+
+EXPECTED OUTPUT:
+
+text
+   1   2   3   4   5   6
+   2   4   6   8  10  12
+   3   6   9  12  15  18
+   4   8  12  16  20  24
+   5  10  15  20  25  30
+   6  12  18  24  30  36
+
+
+RESULT:
+
+The program was successfully executed and displayed a 6 × 6 multiplication table using nested for loops.
+

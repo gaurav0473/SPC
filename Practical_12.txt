@@ -1,0 +1,36 @@
+EXPERIMENT NO. 12
+
+AIM:
+To create a C program to check whether a given number is an Armstrong number or not using a for loop.
+
+CONCEPTS USED:
+1. for loop.
+2. Modulus operator (%).
+3. Division operator (/).
+4. Digit extraction using modulus and division.
+5. Temporary variables.
+6. Accumulator variable.
+7. Arithmetic operations.
+8. if-else conditional statement.
+9. Armstrong number logic.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of a for loop to check whether a given number is an Armstrong number. An Armstrong number is a number equal to the sum of its digits, each raised to the power of the total number of digits. The program extracts digits using the modulus and division operators, calculates their cubes, and compares the sum with the original number to determine whether it is an Armstrong number.
+
+EXPECTED OUTPUT:
+Example 1:
+Enter a number: 153
+153 is an Armstrong number
+
+Example 2:
+Enter a number: 123
+123 is not an Armstrong number
+
+RESULT:
+Successfully implemented and executed a C program using a for loop, modulus, and division operators to check whether a number is an Armstrong number. Understood digit extraction and arithmetic operations in C programming.
+

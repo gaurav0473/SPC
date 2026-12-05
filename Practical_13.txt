@@ -1,0 +1,32 @@
+EXPERIMENT NO. 13
+
+AIM:
+To create a C program to count the number of digits in a given number and print its reverse using loops and arithmetic operators.
+
+CONCEPTS USED:
+1. do-while loop.
+2. Modulus operator (%).
+3. Integer division operator (/).
+4. Digit extraction using modulus.
+5. Reversing a number using arithmetic operations.
+6. Counter variable.
+7. Accumulator variable.
+8. Long long int data type.
+9. Loop condition and termination.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of a do-while loop to count the digits of a number and calculate its reverse. The modulus operator (%) extracts the last digit, while integer division (/) removes the last digit from the original number. A counter variable keeps track of the total number of digits, and the reversed number is constructed by repeatedly multiplying the current reverse by 10 and adding the extracted digit.
+
+EXPECTED OUTPUT:
+Enter a positive number: 12345
+Number of digits = 5
+Reversed number = 54321
+
+RESULT:
+Successfully implemented and executed a C program using a do-while loop, modulus, and division operators to count the digits and reverse a given number.
+

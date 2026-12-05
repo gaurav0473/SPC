@@ -1,0 +1,36 @@
+EXPERIMENT NO. 15
+
+AIM:
+To write C programs using the switch-case statement:
+(i) To check whether an input alphabet is a vowel or consonant.
+(ii) To check whether a given number is positive, negative, or zero.
+
+CONCEPTS USED:
+1. switch-case statement.
+2. Multiple case labels.
+3. default case.
+4. break statement.
+5. Case fall-through.
+6. Character input using scanf().
+7. Integer input using scanf().
+8. Conditional (ternary) operator.
+9. Decision-making statements.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of switch-case statements for decision-making in C programming. In the first part, the program accepts an alphabet and checks whether it is a vowel or consonant using multiple case labels. In the second part, it accepts an integer and uses a switch-case statement with the ternary operator to determine whether the number is positive, negative, or zero. The break statement is used to terminate each case.
+
+EXPECTED OUTPUT:
+Example:
+Enter an alphabet: A
+Vowel
+Enter a number: -5
+Negative Number
+
+RESULT:
+Successfully implemented and executed C programs using switch-case statements to identify vowels and consonants and classify numbers as positive, negative, or zero.
+

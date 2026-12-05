@@ -1,0 +1,60 @@
+EXPERIMENT NO. 22
+
+AIM:
+
+To write a C program to store students' marks in an array, calculate total and average marks, find the highest and lowest marks, and perform matrix addition using a two-dimensional array.
+
+CONCEPTS USED:
+
+- One-dimensional array (1D array)
+- Two-dimensional array (2D array)
+- Array declaration and initialization
+- Array traversal
+- Nested for loops
+- Matrix addition
+- Total and average calculation
+- Finding maximum and minimum values
+- Type casting
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the use of one-dimensional and two-dimensional arrays in C.
+
+- Student Marks: Stores marks of students in a one-dimensional array and calculates their total and average marks.
+- Highest and Lowest Marks: Compares array elements to find the highest and lowest marks.
+- Matrix Addition: Uses two 2D arrays of size 2 × 2 to store matrix elements. It adds corresponding elements of both matrices and displays the resulting sum matrix.
+- Nested Loops: Uses nested for loops to access and process elements of two-dimensional arrays.
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+
+Enter number of students (1-100): 5
+Enter marks: 80 90 70 85 75
+Enter 4 elements of matrix A: 1 2 3 4
+Enter 4 elements of matrix B: 5 6 7 8
+
+
+Output:
+
+
+Total = 400
+Average = 80.00
+Highest = 90
+Lowest = 70
+Sum matrix:
+6       8
+10      12
+
+
+RESULT:
+
+The program was successfully executed to calculate total, average, highest and lowest student marks using a one-dimensional array and perform matrix addition using two-dimensional arrays.

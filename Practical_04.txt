@@ -1,0 +1,32 @@
+EXPERIMENT NO. 4
+
+AIM:
+To write a C program to accept user input for name, age, and marks in three subjects and display the student details in a properly formatted manner.
+
+CONCEPTS USED:
+1. printf() function for displaying output.
+2. scanf() function for accepting user input.
+3. Format specifiers (%s, %d, %f).
+4. Character arrays for storing strings.
+5. Integer and floating-point variables.
+6. Reading strings containing spaces.
+7. Arithmetic operations for calculating total marks.
+8. Formatted output using printf().
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates how to accept and display student information using C programming. It uses character arrays to store the student's name, integer variables for age, and floating-point variables for subject marks. The scanf() function is used to accept input, while printf() displays the information in a structured format. It also calculates and displays the total marks obtained in three subjects.
+
+EXPECTED OUTPUT:
+Student details including:
+- Name
+- Age
+- Marks in three subjects
+- Total marks
+
+RESULT:
+Successfully developed and executed a C program to accept student details, calculate total marks, and display the information in a formatted manner using scanf() and printf() functions.

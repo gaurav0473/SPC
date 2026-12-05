@@ -1,0 +1,48 @@
+EXPERIMENT NO. 23
+
+AIM:
+
+To write a C program to find all duplicate elements in a given array of integers.
+
+CONCEPTS USED:
+
+- One-dimensional arrays
+- Array traversal
+- Nested for loops
+- Duplicate element detection
+- if statements
+- Comparison operators
+- Flag variables
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program finds all duplicate elements in an array of integers entered by the user.
+
+- Array Input: Takes the size of the array and its elements from the user.
+- Array Traversal: Uses a for loop to visit each element of the array.
+- Duplicate Checking: Uses nested for loops to compare the current element with previous and subsequent elements.
+- Avoiding Repetition: Uses before and after flag variables to ensure that each duplicate value is printed only once.
+- Result Display: Displays all duplicate elements. If no duplicates are found, it displays "None".
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+Enter size (1-100): 7
+Enter elements: 1 2 3 2 4 5 1
+
+
+Output:
+
+Duplicate elements: 1 2
+
+RESULT:
+
+The program was successfully executed to identify and display all duplicate elements in a given array without printing repeated duplicate values.

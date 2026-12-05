@@ -1,0 +1,48 @@
+EXPERIMENT NO. 21
+
+AIM:
+
+To experiment with different storage classes in C, including auto, static, register, and extern variables.
+
+CONCEPTS USED:
+
+- Storage classes
+- auto variable
+- static variable
+- register variable
+- extern variable
+- Variable scope
+- Variable lifetime
+- Global and local variables
+- for loop
+- User-defined functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the four storage classes in C and explains their scope and lifetime.
+
+- auto: The auto variable is a local variable that is created whenever the function is called. Its value is initialized again on each call.
+- static: The static variable retains its value between function calls and is initialized only once.
+- register: The register variable suggests that the compiler store the variable in a CPU register for faster access. It has local scope.
+- extern: The extern keyword declares a global variable that is defined elsewhere in the program and can be accessed by different functions.
+
+The program calls the counter() function three times to demonstrate the difference between auto and static variables. It also uses register in a for loop and `extern` to access a global variable.
+
+EXPECTED OUTPUT:
+
+ id="v9p4qw"
+auto = 1, static = 1
+auto = 1, static = 2
+auto = 1, static = 3
+extern total = 100
+
+
+RESULT:
+
+The program was successfully executed to demonstrate auto, static, register, and extern storage classes and understand their scope and lifetime in C.

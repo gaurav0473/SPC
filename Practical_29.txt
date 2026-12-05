@@ -1,0 +1,59 @@
+EXPERIMENT NO. 29
+
+AIM:
+
+To write a C program to store and display the information of five employees using an array of structures and arrays within a structure.
+
+CONCEPTS USED:
+
+- Structures (struct)
+- Array of structures
+- Arrays within structures
+- Character arrays
+- Float arrays
+- Structure members
+- Nested for loops
+- Member access operator (.)
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the use of arrays of structures and arrays within structures to store employee information.
+
+- Structure Declaration: Defines a structure named Employee containing employee ID, name, and an array of three         salary values.
+- Array of Structures: Creates an array of five employee structures to store information about five employees.
+- User Input: Accepts the ID, name, and three monthly salary values of each employee.
+- Array within Structure: Uses a salary array inside the structure to store salary information for three months.
+- Nested Loops: Uses nested for loops to input and display employee salary details.
+- Result Display: Displays all employee information in a tabular format.
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+Enter id, name, 3 salaries: 101 Rahul 20000 21000 22000
+Enter id, name, 3 salaries: 102 Aman 25000 26000 27000
+Enter id, name, 3 salaries: 103 Ravi 18000 19000 20000
+Enter id, name, 3 salaries: 104 Mohit 30000 31000 32000
+Enter id, name, 3 salaries: 105 Karan 22000 23000 24000
+
+
+Output:
+
+ID      Name    Month1  Month2  Month3
+101     Rahul   20000   21000   22000
+102     Aman    25000   26000   27000
+103     Ravi    18000   19000   20000
+104     Mohit   30000   31000   32000
+105     Karan   22000   23000   24000
+```
+
+RESULT:
+
+The program was successfully executed to store and display the information of five employees using an array of

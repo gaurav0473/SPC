@@ -1,0 +1,77 @@
+EXPERIMENT NO. 30
+
+AIM:
+
+To write a menu-driven C program to demonstrate string operations using functions such as strlen(), strcat(), strcpy(), strcmp(), and a user-defined reverse() function.
+
+CONCEPTS USED:
+
+- Strings and character arrays
+- string.h header file
+- strlen() – String length
+- strcat() – String concatenation
+- strcpy() – String copying
+- strcmp() – String comparison
+- User-defined string reversal function
+- do-while loop
+- switch-case statement
+- Menu-driven programming
+- Functions and conditional statements
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates different string operations through a menu-driven approach using a do-while loop and switch-case statement.
+
+- String Length: Uses strlen() to calculate the length of a string.
+- String Concatenation: Uses strcat() to join two strings.
+- String Copying: Uses strcpy() to copy one string into another.
+- String Comparison: Uses strcmp() to check whether two strings are equal or not.
+- String Reversal: Uses a user-defined reverse() function to reverse a string by swapping characters from both ends.
+
+The program repeatedly displays a menu until the user selects the exit option. Since strrev() is not a standard C function and is unavailable in standard GCC, string reversal is implemented using a user-defined function.
+
+EXPECTED OUTPUT:
+
+Sample execution for different menu choices:
+
+1.Length 2.Concat 3.Copy 4.Compare 5.Reverse 6.Exit
+Enter choice: 1
+Enter string: Hello
+Length = 5
+
+1.Length 2.Concat 3.Copy 4.Compare 5.Reverse 6.Exit
+Enter choice: 2
+Enter string: Hello
+Enter second string: World
+Result = HelloWorld
+
+1.Length 2.Concat 3.Copy 4.Compare 5.Reverse 6.Exit
+Enter choice: 3
+Enter string: Hello
+Copied = Hello
+
+1.Length 2.Concat 3.Copy 4.Compare 5.Reverse 6.Exit
+Enter choice: 4
+Enter string: Hello
+Enter second string: Hello
+Equal
+
+1.Length 2.Concat 3.Copy 4.Compare 5.Reverse 6.Exit
+Enter choice: 5
+Enter string: Hello
+Reversed = olleH
+
+1.Length 2.Concat 3.Copy 4.Compare 5.Reverse 6.Exit
+Enter choice: 6
+Exiting...
+
+
+RESULT:
+
+The program was successfully executed to demonstrate string length, concatenation, copying, comparison, and reversal using standard string functions and a user-defined function in C.

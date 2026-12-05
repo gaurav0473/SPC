@@ -1,0 +1,53 @@
+EXPERIMENT NO. 20
+
+AIM:
+
+To write user-defined functions for:
+1. Calculating the factorial of a number.
+2. Checking whether a number is prime or not.
+3. Swapping two numbers using pointers.
+
+CONCEPTS USED:
+
+- User-defined functions
+- Function declaration and definition
+- Function calling
+- Return values
+- for loop
+- Prime number checking
+- Factorial calculation
+- Pointers
+- Call by reference
+- Swapping two numbers
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the use of user-defined functions to perform three different operations.
+
+- Factorial: The factorial() function calculates the factorial of a given number using a for loop and returns the result.
+- Prime Number: The prime() function checks whether the given number is prime or not and returns 1 for prime numbers and 0 for non-prime numbers.
+- Swapping: The swap() function exchanges the values of two numbers using pointers. It uses call by reference to modify the original variables.
+
+EXPECTED OUTPUT:
+
+For input:
+
+Enter a number: 5
+Enter two numbers: 10 20
+
+Output:
+
+Factorial = 120
+5 is Prime
+After Swapping: a = 20, b = 10
+
+
+RESULT:
+
+The program was successfully executed to calculate factorial, check prime numbers, and swap two numbers using user-defined functions and pointers.

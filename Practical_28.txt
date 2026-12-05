@@ -1,0 +1,50 @@
+EXPERIMENT NO. 28
+
+AIM:
+
+To write a C program to add two complex numbers using structures and functions.
+
+CONCEPTS USED:
+
+- Structures (struct)
+- Structure declaration
+- Structure members
+- Passing structures to functions
+- Functions returning structures
+- Member access operator (.)
+- Arithmetic operations
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the use of structures and user-defined functions to add two complex numbers in C.
+
+- Structure Declaration: Defines a structure named Complex containing two members: real and imaginary parts.
+- User Input: Accepts the real and imaginary parts of two complex numbers from the user.
+- Function Calling: Passes both complex number structures to the add() function.
+- Addition: Adds the real parts separately and the imaginary parts separately.
+- Returning Structure: Returns the resulting complex number structure from the function.
+- Result Display: Displays the sum in complex number format.
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+Enter real and imaginary part of first number: 3 4
+Enter real and imaginary part of second number: 2 5
+
+
+Output:
+
+Sum = 5.0 +9.0i
+
+
+RESULT:
+
+The program was successfully executed to add two complex numbers using structures and a user-defined function returning a structure.

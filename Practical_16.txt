@@ -1,0 +1,47 @@
+EXPERIMENT NO. 16
+
+AIM:
+To write a C program to print the following star patterns using nested loops:
+(a) Left-aligned star triangle.
+(b) Right-aligned star triangle.
+Each pattern consists of 6 rows.
+
+CONCEPTS USED:
+1. Nested for loops.
+2. Outer loop and inner loop.
+3. Pattern printing in C.
+4. Row and column logic.
+5. Iteration and loop control.
+6. printf() function.
+7. Use of spaces for pattern alignment.
+8. Use of newline character (\n).
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of nested for loops to print different star patterns in C programming. The outer loop controls the number of rows, while the inner loops control the number of stars and spaces printed in each row. The first pattern displays a left-aligned triangle, while the second pattern uses spaces to create a right-aligned triangle. Both patterns consist of six rows.
+
+EXPECTED OUTPUT:
+
+(a) Left-aligned triangle:
+*
+**
+***
+****
+*****
+******
+
+(b) Right-aligned triangle:
+     *
+    **
+   ***
+  ****
+ *****
+******
+
+RESULT:
+Successfully implemented and executed a C program using nested for loops to print left-aligned and right-aligned star triangle patterns, each consisting of six rows.
+

@@ -1,0 +1,43 @@
+EXPERIMENT NO. 19
+
+AIM:
+
+To write a C program to display prime numbers between two given intervals using a user-defined function.
+
+CONCEPTS USED:
+
+- Function declaration
+- Function definition
+- Function call
+- User-defined functions
+- for loop
+- if statement
+- Modulus operator (%)
+- return statement
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program displays all prime numbers between a lower and an upper limit entered by the user. A user-defined function named isPrime() is used to check whether a number is prime or not.
+
+The function returns 1 if the number is prime and 0 if it is not prime. The main function uses a for loop to check every number within the given interval and displays only the prime numbers.
+
+EXPECTED OUTPUT:
+
+For input:
+
+Enter lower and upper limit: 10 30
+
+
+Output:
+
+Prime numbers: 11 13 17 19 23 29
+
+RESULT:
+
+The program was successfully executed to display all prime numbers between the given intervals using a user-defined function.

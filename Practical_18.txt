@@ -1,0 +1,51 @@
+EXPERIMENT NO. 18
+
+AIM:
+
+To write C programs for:
+1. Printing the first 10 Fibonacci numbers.
+2. Finding the sum of even numbers up to N.
+3. Demonstrating the use of break, continue, and goto statements in loops.
+
+CONCEPTS USED:
+
+- for loop
+- Fibonacci series
+- Even numbers and summation
+- break statement
+- continue statement
+- goto statement
+- Conditional statements
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates different loop operations and control statements in C.
+
+- Fibonacci Series: Uses a for loop to print the first 10 Fibonacci numbers. Each new number is calculated by adding the previous two numbers.
+- Sum of Even Numbers: Takes a value N from the user and calculates the sum of all even numbers from 2 up to N.
+- Continue Statement: Skips the current iteration when the value of i is 2.
+- Break Statement: Terminates the loop when the value of i becomes 4.
+- Goto Statement: Uses a label and goto statement to repeat printing numbers from 1 to 3.
+
+EXPECTED OUTPUT:
+
+For input N = 10:
+
+Fibonacci Series: 0 1 1 2 3 5 8 13 21 34
+Enter N: 10
+Sum of Even Numbers = 30
+Continue: 1 3 4 5
+Break: 1 2 3
+Goto: 1 2 3
+
+
+RESULT:
+
+The program was successfully executed to generate the first 10 Fibonacci numbers, calculate the sum of even numbers up to N, and demonstrate the use of break, continue, and goto statements.

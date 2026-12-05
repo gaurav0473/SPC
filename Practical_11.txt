@@ -1,0 +1,30 @@
+EXPERIMENT NO. 11
+
+AIM:
+To create a C program using a while loop to calculate and display the sum of the first n natural numbers.
+
+CONCEPTS USED:
+1. while loop.
+2. Loop initialization and condition checking.
+3. Loop iteration and termination.
+4. Accumulator variable.
+5. Increment operator (++). 
+6. Assignment operator (+=).
+7. User input using scanf().
+8. Output using printf().
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of a while loop in C programming to calculate the sum of the first n natural numbers. The program accepts a number n from the user and initializes a counter variable and an accumulator variable. The while loop repeatedly adds the current number to the sum and increments the counter until the specified condition becomes false. Finally, the calculated sum is displayed.
+
+EXPECTED OUTPUT:
+Enter n: 5
+Sum of first 5 natural numbers = 15
+
+RESULT:
+Successfully implemented and executed a C program using a while loop to calculate the sum of the first n natural numbers. Understood the working of loops, counters, and accumulator variables.
+

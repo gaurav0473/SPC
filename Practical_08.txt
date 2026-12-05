@@ -1,0 +1,33 @@
+EXPERIMENT NO. 8
+
+AIM:
+To write a C program using the ternary operator to find the maximum of three numbers and perform type casting between int, float, and char data types.
+
+CONCEPTS USED:
+1. Conditional (ternary) operator (?:).
+2. Nested ternary operator.
+3. Finding the maximum of three numbers.
+4. Implicit type conversion.
+5. Explicit type conversion (type casting).
+6. Conversion between int and float.
+7. Conversion between int and char.
+8. printf() function for displaying results.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of the conditional or ternary operator to find the maximum among three integer values. It also explains type conversion in C programming. Explicit type casting is performed using the casting operator to convert an integer into a float, an integer into a character, and a floating-point number into an integer. The program displays the results of these conversions.
+
+EXPECTED OUTPUT:
+Maximum Number = 25
+
+Int to Float = 10.00
+Int to Char = A
+Float to Int = 12
+
+RESULT:
+Successfully implemented and executed a C program using the ternary operator to find the maximum of three numbers. Understood implicit and explicit type conversion between int, float, and char data types.
+

@@ -1,0 +1,25 @@
+EXPERIMENT NO. 1
+
+AIM:
+To install a C compiler (GCC/Code::Blocks), set up an Integrated Development Environment (IDE), and compile and execute the first "Hello, World!" program.
+
+CONCEPTS USED:
+1. Installation of C compiler (GCC).
+2. Setting up Code::Blocks IDE.
+3. Understanding the compilation and execution process.
+4. Writing and executing a basic C program.
+5. Understanding the main() function and printf() statement.
+
+SOFTWARE USED:
+- Code::Blocks IDE
+- MinGW (GCC Compiler)
+- C Programming Language
+
+DESCRIPTION:
+This experiment introduces the basic setup required for C programming. It involves installing the Code::Blocks IDE with the MinGW compiler, configuring the GNU GCC compiler, creating a C console application, and executing a simple "Hello, World!" program to verify that the development environment is working correctly.
+
+EXPECTED OUTPUT:
+Hello, World!
+
+RESULT:
+Successfully installed and configured the C compiler and Code::Blocks IDE. The first C program, "Hello, World!", was compiled and executed successfully.

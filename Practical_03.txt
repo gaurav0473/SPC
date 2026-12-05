@@ -1,0 +1,30 @@
+EXPERIMENT NO. 3
+
+AIM:
+To write a C program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of single-line and multi-line comments in the code.
+
+CONCEPTS USED:
+1. Preprocessor directives.
+2. #include directive for including header files.
+3. #define directive for defining constants.
+4. Function-like macros.
+5. Single-line comments (//).
+6. Multi-line comments (/* */).
+7. Use of macros in mathematical calculations.
+8. printf() function for displaying output.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the use of preprocessor directives and macros in C programming. The #include directive is used to include the standard input-output header file, while #define is used to create constants and function-like macros. It also explains how single-line and multi-line comments are used to improve code readability and how commented code is ignored during compilation.
+
+EXPECTED OUTPUT:
+Radius = 5.00
+Area = 78.54
+Circumference = 31.42
+
+RESULT:
+Successfully implemented and executed a C program using preprocessor directives, symbolic constants, function-like macros, and comments. Understood how macros simplify calculations and how comments affect program readability without changing its output.

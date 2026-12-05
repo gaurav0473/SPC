@@ -1,0 +1,35 @@
+EXPERIMENT NO. 6
+
+AIM:
+To write a C program to demonstrate different data types and type modifiers. Display their sizes using the sizeof() operator and perform basic arithmetic operations.
+
+CONCEPTS USED:
+1. Basic data types (int, char, float, double).
+2. Type modifiers (short, long, unsigned).
+3. sizeof() operator.
+4. Memory size of different data types.
+5. Declaration and initialization of variables.
+6. Arithmetic operators (+, -, *, /).
+7. Format specifiers (%zu, %u, %f).
+8. Floating-point arithmetic operations.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates different data types and type modifiers available in C programming. The sizeof() operator is used to determine the memory size occupied by various data types, including char, short int, int, long int, long long, float, double, and long double. The program also uses unsigned integer and floating-point variables to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
+
+EXPECTED OUTPUT:
+Displays the sizes of different data types in bytes, followed by:
+- Sum = 26
+- Difference = 14
+- Product = 18.75
+- Quotient = 3.00
+
+Note: The exact sizes of some data types may vary depending on the compiler and system architecture.
+
+RESULT:
+Successfully implemented and executed a C program to demonstrate different data types, type modifiers, and the sizeof() operator. Performed basic arithmetic operations and understood memory size variations across data types.
+

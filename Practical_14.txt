@@ -1,0 +1,30 @@
+EXPERIMENT NO. 14
+
+AIM:
+To implement a C program to generate and display the Fibonacci series up to a specified number of terms using a for loop.
+
+CONCEPTS USED:
+1. for loop.
+2. Fibonacci series.
+3. Initialization of variables.
+4. Arithmetic addition.
+5. Updating previous and current terms.
+6. Sequential execution of statements.
+7. User input using scanf().
+8. Output using printf().
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the generation of the Fibonacci series using a for loop in C programming. In this series, each term is obtained by adding the previous two terms. The program accepts the number of terms from the user and uses three variables to store the previous terms and calculate the next term. The series starts with 0 and 1, and continues until the specified number of terms is displayed.
+
+EXPECTED OUTPUT:
+Enter number of terms: 7
+Fibonacci Series: 0 1 1 2 3 5 8
+
+RESULT:
+Successfully implemented and executed a C program to generate the Fibonacci series using a for loop. Understood the logic of updating variables and generating a sequence based on the sum of the previous two terms.
+

@@ -1,0 +1,51 @@
+EXPERIMENT NO. 27
+
+AIM:
+
+To write a C program to add two distances measured in feet and inches using the concept of structures.
+
+CONCEPTS USED:
+
+- Structures (struct)
+- Structure declaration
+- Passing structures to functions
+- User-defined functions
+- Structure return values
+- Member access operator (.)
+- while loop
+- Distance conversion (12 inches = 1 foot)
+- Arithmetic operations
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the use of structures and functions to add two distances measured in feet and inches.
+
+- Structure Declaration: Defines a structure named Distance containing two members: feet and inches.
+- User Input: Accepts two distances from the user in feet and inches.
+- Function Calling: Passes both structures to the user-defined add() function.
+- Distance Addition: Adds the feet and inches of both distances separately.
+- Unit Conversion: Uses a while loop to convert every 12 inches into 1 foot.
+- Result Display: Returns the final distance structure and displays the total distance.
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+Enter first distance (feet inch): 5 8
+Enter second distance (feet inch): 3 7
+
+
+Output:
+
+Sum = 9 feet 3.0 inch
+
+
+RESULT:
+
+The program was successfully executed to add two distances in feet and inches using structures and functions, including the conversion of inches into feet.

@@ -1,0 +1,47 @@
+EXPERIMENT NO. 7
+
+AIM:
+To implement a C program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations and display their results clearly.
+
+CONCEPTS USED:
+1. Arithmetic operators (+, -, *, /, %).
+2. Relational operators (>, <, ==, !=, >=, <=).
+3. Logical operators (&&, ||, !).
+4. Assignment operators (=, +=, -=, *=, /=).
+5. Increment operator (++). 
+6. Decrement operator (--).
+7. Bitwise operators (&, |, ^).
+8. Expressions and operator evaluation.
+9. printf() function for displaying results.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates various operators available in C programming. Arithmetic operators are used for mathematical calculations, relational operators compare values, and logical operators combine conditions. Assignment operators modify variable values, while increment and decrement operators increase or decrease values by one. Bitwise operators perform operations directly on the binary representation of integers. The results of these operations are displayed using printf().
+
+EXPECTED OUTPUT:
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Modulus = 0
+
+a > b = 1
+a == b = 0
+Logical AND = 1
+Logical OR = 1
+
+Assignment (c+=b) = 15
+Increment = 11
+Decrement = 10
+
+Bitwise AND = 0
+Bitwise OR = 15
+Bitwise XOR = 15
+
+RESULT:
+Successfully implemented and executed a C program demonstrating arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators. Understood how different operators work and how their results are evaluated in C programming.
+

@@ -1,0 +1,36 @@
+EXPERIMENT NO. 5
+
+AIM:
+To declare variables of different data types (int, float, char) and constants in C. Assign values and display them. Experiment with naming conventions and understand local, global, and block scope.
+
+CONCEPTS USED:
+1. Variables and their declaration.
+2. Basic data types (int, float, char).
+3. Constants using const keyword.
+4. Symbolic constants using #define.
+5. Rules and conventions for naming variables.
+6. Global variables and their scope.
+7. Local variables and their scope.
+8. Block scope and variable shadowing.
+9. printf() function for displaying values.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the declaration and initialization of variables of different data types, including integers, floating-point numbers, and characters. It explains how constants are defined using the const keyword and #define directive. The program also demonstrates global, local, and block scope by declaring variables inside and outside functions and blocks. It helps understand variable naming conventions and how variable scope affects accessibility.
+
+EXPECTED OUTPUT:
+Age = 18
+Percentage = 86.50
+Grade = A
+PI = 3.14, Max marks = 100
+Global college code = 101
+Inside block, age = 25
+Outside block, age = 18
+
+RESULT:
+Successfully implemented and executed a C program using different data types, variables, and constants. Understood variable naming conventions and the difference between global, local, and block scope.
+

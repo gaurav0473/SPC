@@ -1,0 +1,54 @@
+EXPERIMENT NO. 26
+
+AIM:
+
+To write a C program to implement a structure for storing student details, store multiple students in an array of structures, and display their information.
+
+CONCEPTS USED:
+
+- Structures (struct)
+- Structure declaration
+- Array of structures
+- Structure members
+- Member access operator (.)
+- for loop
+- Character arrays
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program demonstrates the use of structures in C to store and manage student information.
+
+- Structure Declaration: Defines a structure named Student containing roll number, name, and marks.
+- Array of Structures: Creates an array of structures to store details of multiple students.
+- User Input: Accepts the number of students and their roll numbers, names, and marks.
+- Member Access: Uses the dot (.) operator to access individual structure members.
+- Display Information: Uses a for loop to display the details of all students in a tabular format.
+
+The program supports a maximum of 50 students.
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+Enter number of students (max 50): 2
+Enter roll, name, marks: 101 Rahul 85.5
+Enter roll, name, marks: 102 Aman 90
+
+
+Output:
+
+Roll    Name    Marks
+101     Rahul   85.50
+102     Aman    90.00
+```
+
+RESULT:
+
+The program was successfully executed to store and display multiple students details using structures and an array of structures in C.

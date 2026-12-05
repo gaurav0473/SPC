@@ -1,0 +1,37 @@
+EXPERIMENT NO. 9
+
+AIM:
+To write a C program to evaluate the following mathematical equations using arithmetic expressions:
+(i) V = u + at
+(ii) S = ut + (1/2)at²
+(iii) T = 2a + √b + 9c
+(iv) H = √(b² + p²)
+
+CONCEPTS USED:
+1. Arithmetic expressions and operators.
+2. Operator precedence and associativity.
+3. Mathematical calculations using variables.
+4. Floating-point data types.
+5. scanf() function for accepting user input.
+6. printf() function for displaying results.
+7. math.h header file.
+8. sqrt() function for calculating square roots.
+9. Linking mathematical library (-lm) in Linux.
+
+SOFTWARE USED:
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+This experiment demonstrates the evaluation of mathematical equations using C programming. The program accepts values from the user and performs calculations using arithmetic operators. It uses the sqrt() function from the math.h header file to calculate square roots. The experiment also explains operator precedence and the use of floating-point variables in mathematical computations.
+
+EXPECTED OUTPUT:
+Displays the calculated values of:
+- V (Final velocity)
+- S (Displacement)
+- T (Mathematical expression)
+- H (Hypotenuse-like expression)
+
+RESULT:
+Successfully implemented and executed a C program to evaluate the given mathematical equations using arithmetic operators and mathematical functions. Understood the use of the math.h header file and sqrt() function in C programming.

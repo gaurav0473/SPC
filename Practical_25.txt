@@ -1,0 +1,51 @@
+EXPERIMENT NO. 25
+
+AIM:
+
+To write a C program to find the transpose of a matrix using the concept of arrays.
+
+CONCEPTS USED:
+
+- Two-dimensional arrays (2D arrays)
+- Matrix transpose
+- Rows and columns
+- Nested for loops
+- Array traversal
+- scanf() and printf() functions
+
+SOFTWARE USED:
+
+- Visual Studio Code (VS Code)
+- GCC Compiler
+- C Programming Language
+
+DESCRIPTION:
+
+This program calculates and displays the transpose of a matrix using a two-dimensional array in C.
+
+- Matrix Input: Takes the number of rows and columns from the user and accepts the matrix elements.
+- Array Storage: Stores the matrix elements in a two-dimensional array.
+- Transpose Calculation: Interchanges the rows and columns of the original matrix. The element at position [i][j] is displayed at position [j][i] in the transpose.
+- Result Display: Uses nested for loops to display the transposed matrix.
+
+The program supports matrices with a maximum size of 10 × 10.
+
+EXPECTED OUTPUT:
+
+For sample input:
+
+Enter rows and columns (max 10): 2 3
+Enter elements: 1 2 3 4 5 6
+
+
+Output:
+
+Transpose:
+1       4
+2       5
+3       6
+
+
+RESULT:
+
+The program was successfully executed to find and display the transpose of a matrix using two-dimensional arrays.

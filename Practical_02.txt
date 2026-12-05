@@ -1,0 +1,29 @@
+EXPERIMENT NO. 2
+
+AIM:
+To write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with the main() function and basic C syntax, and compile and execute the program.
+
+CONCEPTS USED:
+1. Structure of a C program.
+2. main() function and its role.
+3. printf() function for displaying output.
+4. Single-line comments (//).
+5. Multi-line comments (/* */).
+6. Newline character (\n).
+7. Compilation and execution of a C program.
+8. return 0 statement.
+
+SOFTWARE USED:
+- C Programming Language
+- GCC Compiler
+- Visual Studio Code (VS Code)
+
+DESCRIPTION:
+This experiment demonstrates the basic structure and syntax of a C program. It uses the main() function as the entry point, printf() to display messages on the screen, and comments to explain the code. The program is compiled and executed to understand the basic working of C programming.
+
+EXPECTED OUTPUT:
+Hello, C!
+This is my first C program.
+
+RESULT:
+Successfully written, compiled, and executed a basic C program using the main() and printf() functions. Understood the use of comments and basic C programming syntax.
